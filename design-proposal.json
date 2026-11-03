@@ -1,0 +1,13 @@
+{
+  "site": "natyainstitute",
+  "industry": "dance-institute",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": [], "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#59 Kinetic Typography"] },
+  "fonts": ["Playfair Display"],
+  "palette": ["#EE7F2D", "#131D47"],
+  "hero": "asymmetric split: giant kinetic serif title over white left, tall B/W leaping dancer photo right with slow zoom, orange stage photo inset",
+  "sections": ["asymmetric split hero", "legacy timeline with off-grid photo collage", "guru switcher with faculty row", "asymmetric course grid with admissions tile", "traditional vs contemporary performance diptych", "outreach programme tabs", "visit: map + hours + photo", "navy compact footer"],
+  "motifs": ["dancer silhouette from the logo", "spiral swash of the logo i"],
+  "components": ["KineticHeading", "GuruSwitcher", "CourseGrid", "WorksDiptych", "ReachTabs", "FooterHeight", "SmoothScroll"],
+  "header": "sticky white, logo left, menu right",
+  "footer": "navy single band with logo, nav, socials"
+}

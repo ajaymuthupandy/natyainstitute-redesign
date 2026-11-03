@@ -1,0 +1,28 @@
+{
+  "site": "natyainstitute",
+  "originalUrl": "https://www.natyainstitute.com",
+  "originalDomain": "natyainstitute.com",
+  "siteType": "single-page",
+  "industry": "dance-institute",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Playfair Display", "allowed": ["Playfair Display"], "maxFamilies": 1 },
+  "colours": { "brand": ["#EE7F2D", "#131D47"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#13 Contemporary Editorial", "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design"], "interaction": ["#59 Kinetic Typography"]
+  },
+  "notes": [
+    "Brand colours from the logo (orange + navy); Wix theme crimson not used",
+    "2026-11-03: user asked for more interaction and 3D tilt cards (hover tilt on cards and photos, pointer devices only)",
+    "Phone href on original (+91 9591520870) differs from displayed numbers; displayed numbers used"
+  ]
+}
